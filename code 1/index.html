@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Point - Cannabis Legale</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="logo-green">Green</span><span class="logo-point">Point</span>
+        </div>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div id="overlay"></div>
+
+    <aside id="side-menu">
+        <nav>
+            <ul>
+                <li><a data-section="home">Home</a></li>
+                <li><a data-section="products">Prodotti</a></li>
+                <li><a data-section="about">Chi Siamo</a></li>
+                <li><a data-section="contact">Contatti</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <section id="home" class="active">
+        <div class="hero-content">
+            <h1>Benvenuto da Green Point</h1>
+            <p class="subtitle">Cannabis legale di qualità premium in Italia</p>
+            <p class="hero-description">Scopri la nostra selezione di infiorescenze, hashish e prodotti CBD. Qualità garantita.</p>
+            <a href="#" class="cta-button" data-section="products">Scopri i Prodotti</a>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2>I Nostri Prodotti</h2>
+        <p class="subtitle">Cannabis light certificata THC &lt; 0,6%</p>
+        
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">Tutti</button>
+            <button class="filter-btn" data-filter="weed">Infiorescenze</button>
+            <button class="filter-btn" data-filter="hash">Hashish</button>
+            <button class="filter-btn" data-filter="extra">Extras</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <div class="product-card" data-category="weed">
+                <div class="product-icon">🌸</div>
+                <h3>Orange Bud</h3>
+                <p class="product-description">Aroma agrumato, rilassante. CBD 18%</p>
+                <div class="price">€8/g</div>
+            </div>
+
+            <div class="product-card" data-category="weed">
+                <div class="product-icon">🍇</div>
+                <h3>Purple Haze</h3>
+                <p class="product-description">Note fruttate, perfetta sera. CBD 20%</p>
+                <div class="price">€10/g</div>
+            </div>
+
+            <div class="product-card" data-category="weed">
+                <div class="product-icon">🌿</div>
+                <h3>Lemon Haze</h3>
+                <p class="product-description">Fresca ed energizzante. CBD 16%</p>
+                <div class="price">€9/g</div>
+            </div>
+
+            <div class="product-card" data-category="hash">
+                <div class="product-icon">🤎</div>
+                <h3>Charas Nepal</h3>
+                <p class="product-description">Hash artigianale, aroma speziato</p>
+                <div class="price">€12/g</div>
+            </div>
+
+            <div class="product-card" data-category="hash">
+                <div class="product-icon">🟨</div>
+                <h3>Pollen Marocco</h3>
+                <p class="product-description">Hash setacciato, texture morbida</p>
+                <div class="price">€11/g</div>
+            </div>
+
+            <div class="product-card" data-category="extra">
+                <div class="product-icon">🧪</div>
+                <h3>Olio CBD 10%</h3>
+                <p class="product-description">Spettro completo, 10ml</p>
+                <div class="price">€35</div>
+            </div>
+
+            <div class="product-card" data-category="extra">
+                <div class="product-icon">🍬</div>
+                <h3>Gummies CBD</h3>
+                <p class="product-description">Caramelle 10mg CBD - 20pz</p>
+                <div class="price">€25</div>
+            </div>
+
+            <div class="product-card" data-category="extra">
+                <div class="product-icon">🧴</div>
+                <h3>Crema CBD</h3>
+                <p class="product-description">Lenitiva uso topico, 50ml</p>
+                <div class="price">€30</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>Chi Siamo</h2>
+        <div class="about-content">
+            <p>Green Point è nato dalla passione per la cannabis legale di qualità e dalla volontà di offrire un'esperienza d'acquisto sicura e trasparente.</p>
+            <p>Selezioniamo con cura ogni prodotto, garantendo la conformità alle normative italiane. THC &lt; 0,6%, prodotti certificati.</p>
+            <p>Il nostro team è sempre a disposizione per consigliarti il prodotto più adatto alle tue esigenze.</p>
+            <p class="about-values"><strong>🌿 Qualità • Trasparenza • Legalità 🌿</strong></p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contattaci</h2>
+        <p class="subtitle">Hai domande? Scrivici!</p>
+        
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Telefono">
+            <textarea placeholder="Messaggio" rows="5" required></textarea>
+            <button type="submit" class="submit-btn">Invia Messaggio</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
